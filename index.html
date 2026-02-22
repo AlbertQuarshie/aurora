@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aurora Login Portal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Niconne&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+   
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        letter-spacing: 5px;
+
+        background: linear-gradient(
+          -45deg,
+          #a9d6e5,
+          #2a6f97,
+          #012a4a,
+          #2a6f97,
+          #a9d6e5
+        );
+        background-size: 400% 400%;
+        animation: auroraflow 15s ease infinite;
+      }
+
+      @keyframes auroraflow {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      h1 {
+        margin: 0;
+        padding: 20px 0;
+        background-color: rgb(13 59 102 0.9);
+        color: cornflowerblue;
+        font-family: "Niconne", cursive;
+        font-size: 90px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        text-shadow: 3px 4px 5px black;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      /* Circles */
+      .blob {
+        position: absolute;
+        border-radius: 40%;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        animation: float 6s ease-in-out infinite;
+      }
+      .blob-1 {
+        width: 150px;
+        height: 150px;
+        top: 30%;
+        left: 20%;
+        animation-delay: 0s;
+      }
+      .blob-2 {
+        width: 100px;
+        height: 100px;
+        bottom: 25%;
+        right: 25%;
+        animation-delay: 3s;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+ 
+      .card {
+        width: 500px;
+        height: 500px;
+        z-index: 5;
+        backdrop-filter: blur(15px);
+        background: rgba(255, 255, 255, 0.1);
+
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+
+        box-shadow: 10px 8px 22px rgba(0, 0, 0, 0.3);
+        transition:
+          transform 0.5s ease,
+          box-shadow 0.5s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-20px) scale(1);
+      }
+      /* Form */
+      form {
+        line-height: 3px;
+        letter-spacing: 1px;
+        text-align: center;
+        padding-top: 50px;
+      }
+      h2 {
+        color: white;
+        font-family: "Niconne", cursive;
+        text-decoration: underline;
+        text-shadow: 3px 4px 5px black;
+      }
+      label {
+        font-family: "Source Sans 3", sans-serif;
+      }
+      div {
+        padding-top: 25px;
+      }
+      input {
+        border-radius: 50px;
+      }
+      button {
+        width: 120px;
+        height: 45px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: bold;
+        letter-spacing: 1px;
+        color: white;
+
+        background: linear-gradient(45deg, #a9d6e5, #2a6f97);
+
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+        box-shadow:
+          0 10px 25px rgba(42, 111, 151, 0.6),
+          0 0 40px rgba(169, 214, 229, 0.6);
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Welcome to The Aurora</h1>
+
+    <main>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="card">
+        <form action="">
+          <h2>Enter Your Login Details Below</h2>
+          <div>
+            <label for="Email">Email:</label>
+            <input type="email" id="email" placeholder="Enter Your Email" />
+          </div>
+          <br />
+          <div>
+            <label for="password">Password:</label>
+            <input type="password" placeholder="Enter Your Password" />
+          </div>
+          <br />
+          <br />
+          <br />
+          <button>Glow</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
